@@ -1,48 +1,37 @@
-<div align="center">
+<p align="center">
+  <a href="https://github.com/RunPhantom/Run-Phantom">
+    <picture>
+      <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RunPhantom/Run-Phantom/main/screenshots/hero-dark.svg">
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RunPhantom/Run-Phantom/main/screenshots/hero-narrow-dark.svg">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/RunPhantom/Run-Phantom/main/screenshots/hero-narrow-light.svg">
+      <img src="https://raw.githubusercontent.com/RunPhantom/Run-Phantom/main/screenshots/hero-light.svg" width="1000" alt="Run Phantom. See the run. Find the reason. A debugger and evaluation tool for AI agents that runs on your own computer. Free, open source, no account.">
+    </picture>
+  </a>
+</p>
 
-# Run Phantom
+Your agent says that the refund went through. The tool had failed. You find out
+when a customer writes.
 
-### See the run. Find the reason.
+**Run Phantom records what your agent really did, shows the step that went wrong
+and turns it into a test.** If the next version makes the same mistake, the test
+says so before your customers do.
 
-**A local-first debugger for AI-agent runs.**
+<p align="center">
+  <a href="https://github.com/RunPhantom/Run-Phantom/blob/main/docs/comparison.md">
+    <picture>
+      <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RunPhantom/Run-Phantom/main/screenshots/comparison-duels-dark.svg">
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RunPhantom/Run-Phantom/main/screenshots/comparison-duels-narrow-dark.svg">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/RunPhantom/Run-Phantom/main/screenshots/comparison-duels-narrow-light.svg">
+      <img src="https://raw.githubusercontent.com/RunPhantom/Run-Phantom/main/screenshots/comparison-duels-light.svg" width="1000" alt="How many points Run Phantom scored more than each tool in our own benchmark of 200 agent runs. With the same question: Langfuse 12.5, MLflow 11.5, promptfoo 3.5, Opik 9.5, LangWatch Scenario 1.0, AgentEvals 3.0. Out of the box: Langfuse 26.5, MLflow 19.0, promptfoo 17.5, Opik 12.5, and AgentEvals was 1.0 ahead. Seven of the ten leads are clear.">
+    </picture>
+  </a>
+</p>
 
-OpenTelemetry traces from your agents land in SQLite on your own machine. Spans, tool calls,
-payloads, token counts and the whole conversation — readable, searchable, and still there
-tomorrow morning.
-
-</div>
-
----
-
-## You were about to run it again
-
-The agent did something wrong. You scroll back through stdout and there is nothing useful
-there, because the run that produced the behaviour also destroyed the evidence of it.
-
-So you run it again. Against a nondeterministic system. And hope it misbehaves the same way.
-
-Run Phantom keeps the run. Open the span that failed, read the exact arguments it was called
-with and the exact error it returned, and the answer is already on the screen.
-
----
-
-## The trace outlives the store it lived in
-
-Export a run to a file. Wipe the database. Import the file back.
-
-The run returns with its spans, its streamed events and its conversation intact. No account,
-no upload, no service to be down when you need it.
-
----
-
-## What's here
-
-| Repository | |
-|---|---|
-| **[Run-Phantom](https://github.com/RunPhantom/Run-Phantom)** | The daemon, browser UI, CLI and MCP server. MIT. |
-
----
-
-<div align="center">
-<sub>Nothing leaves the machine. No account, no telemetry, no API key required to read a trace.</sub>
-</div>
+| Start here | What you find there |
+| --- | --- |
+| **[Install](https://github.com/RunPhantom/Run-Phantom#install)** | It runs on macOS, Linux and Windows, and it needs no account. |
+| **[A first result in five minutes](https://github.com/RunPhantom/Run-Phantom#a-first-result-in-five-minutes)** | With the built-in sample runs, without a key. |
+| **[Connect your agent](https://github.com/RunPhantom/Run-Phantom#connect-your-agent)** | Any agent that sends OpenTelemetry traces, and the sessions of Claude Code, Codex and Cursor. |
+| **[How good are the checks?](https://github.com/RunPhantom/Run-Phantom/blob/main/docs/comparison.md)** | A comparison with six other tools. We made and ran it ourselves, and the page says what it does not show. |
+| **[Guides](https://github.com/RunPhantom/Run-Phantom/blob/main/docs/README.md)** | Capture, evaluation, release gates and shared projects. |
+| **[Questions and ideas](https://github.com/RunPhantom/Run-Phantom/discussions)** | Ask, or tell us what is missing. |
